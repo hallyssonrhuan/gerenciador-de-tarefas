@@ -1,0 +1,29 @@
+{
+  "name": "gerenciador-de-tarefas",
+  "version": "1.0.0",
+  "description": "API REST de gerenciamento de tarefas construída em Node.js com TypeScript",
+  "author": "Hallysson Rhuan",
+  "license": "MIT",
+  "main": "dist/servidor.js",
+  "scripts": {
+    "dev": "ts-node src/servidor.ts",
+    "build": "tsc",
+    "start": "node dist/servidor.js"
+  },
+  "keywords": [
+    "nodejs",
+    "typescript",
+    "api",
+    "tarefas",
+    "portfolio"
+  ],
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.0"
+  }
+}
