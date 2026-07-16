@@ -10,7 +10,7 @@ import express from 'express';
 import rotasDeTarefas from './rotas/rotasDeTarefas';
 
 const aplicacao = express();
-const PORTA = process.env.PORTA ? Number(process.env.PORTA) : 3000;
+const PORTA = process.env.PORTA ? Number(process.env.PORTA) : 3333;
 
 aplicacao.use(express.json());
 

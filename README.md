@@ -24,7 +24,7 @@ npm run build
 npm start
 ```
 
-O servidor sobe em `http://localhost:3000`.
+O servidor sobe em `http://localhost:3333` (a porta pode ser alterada pela variável de ambiente `PORTA`).
 
 ## Rotas da API
 
@@ -40,7 +40,7 @@ O servidor sobe em `http://localhost:3000`.
 ### Exemplo: criar uma tarefa
 
 ```bash
-curl -X POST http://localhost:3000/tarefas \
+curl -X POST http://localhost:3333/tarefas \
   -H "Content-Type: application/json" \
   -d '{ "titulo": "Estudar TypeScript", "descricao": "Revisar interfaces e tipos" }'
 ```
