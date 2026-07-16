@@ -1,0 +1,67 @@
+{
+  "info": {
+    "name": "Gerenciador de Tarefas - Hallysson Rhuan",
+    "description": "Colecao de requisicoes da API de gerenciamento de tarefas.\nAutor: Hallysson Rhuan\n\nAntes de usar, inicie o servidor com: npm run dev",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "url_base",
+      "value": "http://localhost:3333"
+    }
+  ],
+  "item": [
+    {
+      "name": "Informacoes da API",
+      "request": {
+        "method": "GET",
+        "url": "{{url_base}}/"
+      }
+    },
+    {
+      "name": "Listar todas as tarefas",
+      "request": {
+        "method": "GET",
+        "url": "{{url_base}}/tarefas"
+      }
+    },
+    {
+      "name": "Buscar tarefa pelo id",
+      "request": {
+        "method": "GET",
+        "url": "{{url_base}}/tarefas/1"
+      }
+    },
+    {
+      "name": "Criar nova tarefa",
+      "request": {
+        "method": "POST",
+        "url": "{{url_base}}/tarefas",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"titulo\": \"Estudar TypeScript\",\n  \"descricao\": \"Revisar interfaces e tipos\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Concluir tarefa",
+      "request": {
+        "method": "PATCH",
+        "url": "{{url_base}}/tarefas/1/concluir"
+      }
+    },
+    {
+      "name": "Excluir tarefa",
+      "request": {
+        "method": "DELETE",
+        "url": "{{url_base}}/tarefas/1"
+      }
+    }
+  ]
+}

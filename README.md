@@ -57,6 +57,15 @@ Resposta:
 }
 ```
 
+## Testando com o Postman
+
+O repositório inclui uma coleção pronta do Postman com todas as requisições da API.
+
+1. Baixe e instale o [Postman](https://www.postman.com/downloads/).
+2. No Postman, clique em **Import** e selecione o arquivo `postman/gerenciador-de-tarefas.postman_collection.json`.
+3. Inicie o servidor com `npm run dev`.
+4. Execute as requisições da coleção **Gerenciador de Tarefas** na ordem que preferir (crie uma tarefa primeiro para ter dados nas consultas).
+
 ## Estrutura do projeto
 
 ```
